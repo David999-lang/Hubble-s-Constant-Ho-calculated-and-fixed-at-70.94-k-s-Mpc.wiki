@@ -8,7 +8,7 @@ Hubble's Constant (Ho) can easily by calculated using the following equation:-
 
 Inputted to this equation:-
 
-    one Mpc is 2360000 light years
+    one Mpc is 3260000 light years
     C is 299792.458 k/s
     Pi is 3.142......
 
